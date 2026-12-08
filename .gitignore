@@ -9,6 +9,9 @@
 /.vscode/
 /.agents/
 AGENTS.md
+THEME2_HANDOFF.md
+fmod_editor.log
+update.txt
 *.csproj
 *.unityproj
 *.sln
