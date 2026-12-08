@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f01e7a3c-775d-477e-803f-bbe001d5163a}">
+		<property name="assetPath">
+			<value>bgm_theme3_cinema.mp3</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>140.61714285714285</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{3989ea45-3204-47ad-8cbe-22b4c43aed34}</destination>
+		</relationship>
+	</object>
+</objects>

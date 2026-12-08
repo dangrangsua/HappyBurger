@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{e7b00f65-0646-405b-9794-d712c092020b}">
+		<property name="name">
+			<value>BurgerCount</value>
+		</property>
+		<relationship name="folder">
+			<destination>{5399ceb0-df71-472d-9ce8-fa166e42b96e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{ae00dbc8-197a-4eeb-80de-fbe4d6983562}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{ae00dbc8-197a-4eeb-80de-fbe4d6983562}">
+		<property name="maximum">
+			<value>50</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

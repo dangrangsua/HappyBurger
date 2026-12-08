@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{297be404-3685-464a-b348-3a42e859348a}">
+		<property name="assetPath">
+			<value>bg_Burger-Please__1.wav</value>
+		</property>
+		<property name="isStreaming">
+			<value>true</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>122.23999999999999</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{3989ea45-3204-47ad-8cbe-22b4c43aed34}</destination>
+		</relationship>
+	</object>
+</objects>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{cfee2f0f-32b3-4ed9-8a68-8d9a9cf09d63}">
+		<property name="assetPath">
+			<value>get money-v2.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1.0187755102040816</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{3989ea45-3204-47ad-8cbe-22b4c43aed34}</destination>
+		</relationship>
+	</object>
+</objects>

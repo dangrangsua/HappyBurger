@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{87c4894a-9bda-4b81-8833-d8580402786f}">
+		<property name="assetPath">
+			<value>burger pop.mp3</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>48</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>0.71999999999999997</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{3989ea45-3204-47ad-8cbe-22b4c43aed34}</destination>
+		</relationship>
+	</object>
+</objects>
