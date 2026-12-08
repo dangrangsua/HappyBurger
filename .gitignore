@@ -7,6 +7,8 @@
 /[Uu]ser[Ss]ettings/
 /.vs/
 /.vscode/
+/.agents/
+AGENTS.md
 *.csproj
 *.unityproj
 *.sln
