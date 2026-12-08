@@ -1,0 +1,103 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &3428103584042960710
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1135061797059779061, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: ac55911002e16db4f8ee5cfb8ac86b9b, type: 3}
+    - target: {fileID: 2690087350886506106, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_Name
+      value: Khach_Beach_Bar
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -10.880197
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.00000008373263
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.392167
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7443418977197899240, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: primaryFoodType
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: useCustomFoodType
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.size
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: possibleFoodTypes.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: 'possibleFoodTypes.Array.data[0]'
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.data[0].foodType
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.data[0].bubbleColor.a
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.data[0].bubbleColor.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.data[0].bubbleColor.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8802198081085076821, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}
+      propertyPath: foodVisuals.Array.data[0].bubbleColor.r
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dc985bc6907191e43a370429f9c76ecc, type: 3}

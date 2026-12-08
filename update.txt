@@ -1,0 +1,4 @@
+xong cơ bản gameplay. có save, bot,...
+v6: Update them map
+v9: xong map
+v12: chac la xong r
